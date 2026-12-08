@@ -1,0 +1,9 @@
+# HTML2EPUB 运行所需的库（setup_env.py / build_exe.py 读取这里）
+# 精简版：PySide6-Essentials 不含网页引擎；完整版会自动换成 PySide6
+PySide6-Essentials>=6.5
+beautifulsoup4>=4.11
+lxml>=4.9
+Pillow>=9.0
+# 可选：opencc-python-reimplemented（繁简转换）。不写在上面——setup_env.py / build_exe.py 会单独安装，
+# 装不上不影响其他功能。要改成必装，去掉下一行开头的 # 即可
+# opencc-python-reimplemented>=0.1.6
